@@ -1,10 +1,18 @@
 # Folder hasil compile (sampah)
 target/
+*.class
 
-# File settingan VS Code (biar gak bentrok sama settingan orang lain)
+# File settingan IDE (biar gak bentrok sama settingan orang lain)
 .vscode/
 .idea/
 *.iml
+.settings/
+.project
+.classpath
+
+# Log & crash dump
+*.log
+hs_err_pid*
 
 # File sampah sistem
 .DS_Store
